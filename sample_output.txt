@@ -1,0 +1,23 @@
+Option parameters
+-----------------
+Type  : Call
+S0    : 100
+K     : 100
+r     : 0.05
+q     : 0
+sigma : 0.2
+T     : 1
+
+Black-Scholes price: 10.450584
+
+Monte Carlo convergence check
+---------------------------------------------------------------
+       Paths        MC Price       Std Error         MC - BS
+---------------------------------------------------------------
+        1000       11.419267        0.502958        0.968683
+       10000       10.595096        0.147732        0.144513
+      100000       10.474081        0.046708        0.023497
+      500000       10.459257        0.020838        0.008673
+
+Optional antithetic variates check
+Antithetic MC price: 10.456195, std error: 0.032901, diff vs BS: 0.005611
